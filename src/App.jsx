@@ -13,7 +13,7 @@ function App() {
   const [editingId, setEditingId] = useState(null);
   const [searchCategory, setSearchCategory] = useState("");
 
-  const API_URL="https://expensetracker-backend-qq2h.onrender.com"
+  const API_URL="https://expensetracker-backend-qq2h.onrender.com/api/expenses"
 
   useEffect(() => {
     loadExpenses();
