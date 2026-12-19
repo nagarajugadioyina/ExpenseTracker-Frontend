@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  background-color: aqua;
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+h4 {
+  color:#c0392b;
+}
+
+.expense-card {
+  background-color: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.expense-card h3 {
+  margin-top: 0;
+  color: #3498db;
+}
+
+.expense-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.form-card {
+  background-color: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.form-card input {
+  display: block;
+  width: 95%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.form-card button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3498db;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-card button:hover {
+  background-color: #2980b9;
+}
+
+.expense-card button {
+  padding: 8px 18px;
+  margin-right: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+.expense-card button:hover {
+  background-color: #c0392b;
+}
+
